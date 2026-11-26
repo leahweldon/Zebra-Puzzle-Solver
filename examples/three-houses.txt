@@ -1,0 +1,23 @@
+Domain-1,2,3
+Var-Aoife
+Var-Ciaran
+Var-Niamh
+Var-Cat
+Var-Dog
+Var-Parrot
+Var-Tea
+Var-Coffee
+Var-Cocoa
+Cons-eqVPC(Aoife = Dog + 1)
+Cons-abs(Aoife - Cat = 1)
+Cons-eqVV(Ciaran = Tea)
+Cons-eqVC(Cocoa = 3)
+Cons-diff(Aoife,Ciaran)
+Cons-diff(Aoife,Niamh)
+Cons-diff(Ciaran,Niamh)
+Cons-diff(Cat,Dog)
+Cons-diff(Cat,Parrot)
+Cons-diff(Dog,Parrot)
+Cons-diff(Tea,Coffee)
+Cons-diff(Tea,Cocoa)
+Cons-diff(Coffee,Cocoa)

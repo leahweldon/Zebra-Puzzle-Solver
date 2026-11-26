@@ -176,8 +176,7 @@ public class ConstraintSolver {
     }
 
     private boolean solve() {
-        // Propagate until no domain changes; the original reduce() only
-        // processed an initial prefix of constraints.
+        // Propagate constraints until no domain changes.
         boolean changed;
         do {
             int[][] before = snapshot();
